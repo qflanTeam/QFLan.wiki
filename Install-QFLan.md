@@ -30,4 +30,4 @@ Please, download and uncompress the correct version of QFLan:
 </li>
 </ol>
 
-<img class="aligncenter" src="https://raw.githubusercontent.com/qflanTeam/QFLan/master/schreenshotMachineLabelled.png" alt="QFLan library missing" />
+<img class="aligncenter" src="https://raw.githubusercontent.com/qflanTeam/QFLan/master/qflanLibrary.png" alt="QFLan library missing" />
