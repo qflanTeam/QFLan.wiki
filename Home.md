@@ -34,7 +34,7 @@ Also it is possible to express conditions like:
  	<li style="text-align: justify;">probability of dumping a machine.</li>
 </ul>
 The tool is provided with a modern integrated development environment built using <a href="https://eclipse.org/Xtext/">XTEXT</a> technology, featuring high-level model and property specification languages.
-<p style="text-align: justify;"><img class="aligncenter" src="http://sysma.imtlucca.it/wp-content/uploads/2017/10/schreenshotMachineLabelled.png" alt="QFLan" /></p>
+<p style="text-align: justify;"><img class="aligncenter" src="https://github.com/qflanTeam/QFLan/blob/master/schreenshotMachineLabelled.png" alt="QFLan" /></p>
 
 <h1>Download and Installation</h1>
 <p style="text-align: justify;"><em>QFLAN</em> is a multi-platform application based on the <a href="http://www.eclipse.org/">Eclipse</a> framework. It does not require any installation process, apart from a working installation of Java 8. For more information, visit the following page:</p>
