@@ -11,11 +11,11 @@ QFLAN is a multi-platform application. It does not require any installation p
 </ul>
 Please, download and uncompress the correct version of <em>QFLAN</em>:
 <ul>
- 	<li><em>QFLAN</em> for MAC OSX machines: <a href="https://www.dropbox.com/s/09w67itauu8lfl5/QFLan.dmg?dl=1">MAC</a>;</li>
- 	<li><em>QFLAN</em> for Windows machines running<strong> Java 32 </strong>bit: <a href="https://www.dropbox.com/s/go8nm1z1g63yipd/QFLan-win32.zip?dl=1">WINJava32</a>;</li>
- 	<li><em>QFLAN</em> for Windows machines running<strong> Java 64 </strong>bit: <a href="https://www.dropbox.com/s/rw2a74gafk6wzof/QFLan-win64.zip?dl=1">WINJava64</a>;</li>
- 	<li><em>QFLAN</em> for Ubuntu machines running <strong>Java 32 </strong>bit: <a href="https://www.dropbox.com/s/a2vyw1t6x9zggpx/QFLan-linux32.zip?dl=1">UbuntuJava32</a>;</li>
- 	<li><em>QFLAN</em> for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://www.dropbox.com/s/jewpaezi4nazyjs/QFLan-linux64.zip?dl=1">UbuntuJava64</a>.</li>
+ 	<li>QFLan for MAC OSX machines: <a href="https://www.dropbox.com/s/09w67itauu8lfl5/QFLan.dmg?dl=1">MAC</a>;</li>
+ 	<li>QFLan for Windows machines running<strong> Java 32 </strong>bit: <a href="https://www.dropbox.com/s/go8nm1z1g63yipd/QFLan-win32.zip?dl=1">WINJava32</a>;</li>
+ 	<li>QFLan for Windows machines running<strong> Java 64 </strong>bit: <a href="https://www.dropbox.com/s/rw2a74gafk6wzof/QFLan-win64.zip?dl=1">WINJava64</a>;</li>
+ 	<li>QFLan for Ubuntu machines running <strong>Java 32 </strong>bit: <a href="https://www.dropbox.com/s/a2vyw1t6x9zggpx/QFLan-linux32.zip?dl=1">UbuntuJava32</a>;</li>
+ 	<li>QFLan> for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://www.dropbox.com/s/jewpaezi4nazyjs/QFLan-linux64.zip?dl=1">UbuntuJava64</a>.</li>
 </ul>
 <h1>First run</h1>
 <ol>
