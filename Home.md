@@ -1,6 +1,6 @@
 # QFLan
 _A framework for quantitative modeling and analysis of highly (re)configurable systems_
-<img class=" alignright" src="https://github.com/qflanTeam/QFLan/blob/master/logo.png" alt="QFLAN" width="200" height="184" />
+<img class=" aligncenter" src="https://github.com/qflanTeam/QFLan/blob/master/logo.png" alt="QFLAN" width="200" height="184" />
 
 <h1>Disclaimer: this page has been anonymized for double-blindness constraints</h1>
 
