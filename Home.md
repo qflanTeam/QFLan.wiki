@@ -40,7 +40,7 @@ The tool is provided with a modern integrated development environment built usi
 <p style="text-align: justify;"><em>QFLAN</em> is a multi-platform application based on the <a href="http://www.eclipse.org/">Eclipse</a> framework. It does not require any installation process, apart from a working installation of Java 8. For more information, visit the following page:</p>
 
 <ul>
- 	<li style="text-align: justify;"><a href="http://sysma.imtlucca.it/tools/qflan/install-qflan/">Install <em>QFLAN</em></a></li>
+ 	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install <em>QFLAN</em></a></li>
 </ul>
 <h1>Usage</h1>
 Currently, the tool has to be intended as accompanying material for the recently submitted draft: <a href="https://www.dropbox.com/s/hkxyfn4cp6uar7o/fase_2018.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems
@@ -48,7 +48,5 @@ Currently, the tool has to be intended as accompanying material for the recently
 
 For reproducibility, we provide in the following page a <em>QFLAN</em> project containing all models and experiments described in the draft:
 <ul>
- 	<li><a href="http://sysma.imtlucca.it/tools/qflan/qflan-examples/">Sample models</a></li>
+ 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
 </ul>
-
-<hr />
