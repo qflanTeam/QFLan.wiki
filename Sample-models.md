@@ -1,5 +1,4 @@
 <h1>Quick Links</h1>
-<h1>Quick Links</h1>
 <ul>
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki">QFLAN main page</a></li>
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLAN</a></li>
