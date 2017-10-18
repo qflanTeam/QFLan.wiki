@@ -6,7 +6,7 @@
 </ul>
 This page provides additional material for the following draft:
 <ul>
- 	<li><a href="https://www.dropbox.com/s/hkxyfn4cp6uar7o/fase_2018.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a>, Submitted</li>
+ 	<li><a href="https://www.dropbox.com/s/hkxyfn4cp6uar7o/fase_2018.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a></li>
 </ul>
 For reproducibility, we provide a <a href="https://www.dropbox.com/s/rw8llkusphin0mh/QFLANModels.zip?dl=1">QFLAN project-UPDATE!!!!</a> containing all models and experiments described in the draft.
 
