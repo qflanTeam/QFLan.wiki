@@ -4,6 +4,7 @@
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLan</a></li>
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Publications">Publications</a></li>
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
+ 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">Source code</a></li>
 </ul>
 
 QFLAN is a multi-platform application. It does not require any installation process, apart from a working installation of <strong>Java 8</strong>:
