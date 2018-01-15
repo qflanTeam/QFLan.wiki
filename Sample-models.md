@@ -4,6 +4,7 @@
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLan</a></li>
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Publications">Publications</a></li>
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
+ 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">Source code</a></li>
 </ul>
 
 This page provides additional material for the following draft:
