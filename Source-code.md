@@ -1,6 +1,6 @@
 The complete source code of QFLan is available <a href="https://drive.google.com/open?id=1J5l85qvgOEmEOyMKIXg7RmGAvPohRDwf">here</a>
 
-It requires:
+In order to build the code it is necessary to:
 <ul>
  <li> To download Eclipse SDK 4.7.1a available <a href="http://download.eclipse.org/eclipse/downloads/drops4/R-4.7.1a-201710090410/">here</a>
 </li>
