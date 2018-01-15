@@ -1,9 +1,11 @@
 <h1>Quick Links</h1>
 <ul>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki">QFLAN main page</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLAN</a></li>
+ 	<li><a href="https://github.com/qflanTeam/QFLan/wiki">QFLan main page</a></li>
+ 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLan</a></li>
+ 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Publications">Publications</a></li>
  	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
 </ul>
+
 This page provides additional material for the following draft:
 <ul>
  	<li><a href="https://www.dropbox.com/s/hkxyfn4cp6uar7o/fase_2018.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a></li>
