@@ -47,7 +47,7 @@ The tool is provided with a modern integrated development environment built usi
 <p style="text-align: justify;">Instead, the complete source code of QFLan is available in the following page:</p>
 
 <ul>
- 	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">here</a></li>
+ 	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">Source code</a></li>
 </ul>
 
 <h1>Usage</h1>
