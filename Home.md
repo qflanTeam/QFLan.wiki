@@ -44,7 +44,11 @@ The tool is provided with a modern integrated development environment built usi
  	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install <em>QFLAN</em></a></li>
 </ul>
 
-The complete source code of QFLan is available <a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">here</a>
+<p style="text-align: justify;">Instead, the complete source code of QFLan is available in the following page:</p>
+
+<ul>
+ 	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">here</a></li>
+</ul>
 
 <h1>Usage</h1>
 Currently, the tool has to be intended as accompanying material for the recently submitted draft: <a href="https://www.dropbox.com/s/tdclnizprfytpg0/fm18%2Btool.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems.</a>
