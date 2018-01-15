@@ -2,7 +2,6 @@
 _A framework for quantitative modeling and analysis of highly (re)configurable systems_
 <img class=" aligncenter" src="https://github.com/qflanTeam/QFLan/blob/master/logo.png" alt="QFLAN" width="200" height="184" />
 
-<h1>Disclaimer: this page has been anonymized for double-blindness constraints</h1>
 
 <h1>Quick Links</h1>
 <ul>
@@ -12,7 +11,7 @@ _A framework for quantitative modeling and analysis of highly (re)configurable s
 </ul>
 <h1>Summary</h1>
 <p style="text-align: justify;"><em>QFLan</em> is a software tool for the modeling and analysis of highly reconfigurable systems, including software product lines.</p>
-<p style="text-align: justify;">The tool offers an easy-to-use, rule-based probabilistic language to specify models with probabilistic behaviour. Quantitative constraints can be used to restrict the class of admissible configurations (or products), like (using a family of reconfigurable vending machines from <a href="https://www.dropbox.com/s/hkxyfn4cp6uar7o/fase_2018.pdf?dl=1">here</a>):
+<p style="text-align: justify;">The tool offers an easy-to-use, rule-based probabilistic language to specify models with probabilistic behaviour. Quantitative constraints can be used to restrict the class of admissible configurations (or products), like (using a family of reconfigurable vending machines from <a href="https://www.dropbox.com/s/tdclnizprfytpg0/fm18%2Btool.pdf?dl=1">here</a>):
 </p>
 
 <ul>
@@ -43,7 +42,7 @@ The tool is provided with a modern integrated development environment built usi
  	<li style="text-align: justify;"><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install <em>QFLAN</em></a></li>
 </ul>
 <h1>Usage</h1>
-Currently, the tool has to be intended as accompanying material for the recently submitted draft: <a href="https://www.dropbox.com/s/hkxyfn4cp6uar7o/fase_2018.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems.</a>
+Currently, the tool has to be intended as accompanying material for the recently submitted draft: <a href="https://www.dropbox.com/s/tdclnizprfytpg0/fm18%2Btool.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems.</a>
 
 <p>
 </p>
