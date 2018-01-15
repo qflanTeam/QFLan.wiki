@@ -7,7 +7,7 @@ In order to build the code it is necessary to:
 <li> To install in Eclipse the
 <a href="https://www.eclipse.org/Xtext/download.html">XTEXT plug-in</a>
 </li>
-<li> To unzip the source code and import in Eclipse all projects therein contained:</li>
+<li> To unzip the archive containing the source code and to import in Eclipse all projects therein contained:</li>
 <ul>
 <li> Decompress the archive</li>
 <li> Right click on the Project Explorer, and select Import. Choose Existing Projects into Workspace and click Next.</li>
