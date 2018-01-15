@@ -2,7 +2,7 @@ The complete source code of QFLan is available <a href="https://drive.google.com
 
 It requires:
 <ul>
- <li> To download Eclipse SDK 4.7.1a available [here](http://download.eclipse.org/eclipse/downloads/drops4/R-4.7.1a-201710090410/)</li>
+ <li> To download Eclipse SDK 4.7.1a available <a href="http://download.eclipse.org/eclipse/downloads/drops4/R-4.7.1a-201710090410/">here</a></li>
 <li> To install in Eclipse the [XTEXT plug-in](https://www.eclipse.org/Xtext/download.html)</li>
 <li> To unzip the source code and import in Eclipse all projects therein contained:</li>
 <ul>
