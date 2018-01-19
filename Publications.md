@@ -9,7 +9,7 @@
 
 The current version of the tool is presented in the following recently submitted draft:
 <ul>
- 	<li> <a href="https://www.dropbox.com/s/tdclnizprfytpg0/fm18%2Btool.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a>, Andrea Vandin, Maurice H. ter Beek, Axel Legay and Alberto Lluch Lafuente, Submitted</li>
+ 	<li> <a href="https://www.dropbox.com/s/76bnw0l6555i7fe/fm18.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a> (<a href="https://www.dropbox.com/s/a7npuxpokeqm93c/fm18_demo.pdf?dl=1">demo</a>), Andrea Vandin, Maurice H. ter Beek, Axel Legay and Alberto Lluch Lafuente, Submitted</li>
 </ul>
 
 Previous versions of the tool have been presented/used in the following papers (see <a href="http://sysma.imtlucca.it/tools/multivesta/qflan/">here</a> for more details):
