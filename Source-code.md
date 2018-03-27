@@ -1,12 +1,3 @@
-<h1>Quick Links</h1>
-<ul>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki">QFLan main page</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLan</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Publications">Publications</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">Source code</a></li>
-</ul>
-
 The complete source code of QFLan is available <a href="https://drive.google.com/open?id=1ta0VGtoKH6hIwSt8is3pzIDE9ZEJucF1">here</a>
 
 In order to build the code it is necessary to:
