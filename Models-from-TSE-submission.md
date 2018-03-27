@@ -1,13 +1,3 @@
-<h1>Quick Links</h1>
-<ul>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki">QFLan main page</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLan</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Models-from-TSE-submission">Models from TSE submission</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Publications">Publications</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">Source code</a></li>
-</ul>
-
 This page provides additional material for the following draft:
 <ul>
  	<li><a href="https://www.dropbox.com/s/trvkb94djzk2fox/tse.pdf?dl=1">A framework for quantitative modeling and analysis of highly (re)configurable systems</a></li>
