@@ -1,14 +1,6 @@
-<h1>Quick Links</h1>
+The current version of the tool is presented in the following recently submitted drafts:
 <ul>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki">QFLan main page</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Install-QFLan">Install QFLan</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Publications">Publications</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Source-code">Source code</a></li>
-</ul>
-
-The current version of the tool is presented in the following recently submitted draft:
-<ul>
+ 	<li> <a href="https://www.dropbox.com/s/trvkb94djzk2fox/tse.pdf?dl=1">A framework for quantitative modeling and analysis of highly (re)configurable systems</a> Maurice H. ter Beek, Axel Legay, Alberto Lluch Lafuente, and Andrea Vandinm Submitted</li>
  	<li> <a href="https://www.dropbox.com/s/76bnw0l6555i7fe/fm18.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a> (<a href="https://www.dropbox.com/s/a7npuxpokeqm93c/fm18_demo.pdf?dl=1">demo</a>), Andrea Vandin, Maurice H. ter Beek, Axel Legay and Alberto Lluch Lafuente, Submitted</li>
 </ul>
 
