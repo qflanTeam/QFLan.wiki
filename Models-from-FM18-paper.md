@@ -1,8 +1,9 @@
 This page provides additional material for the following paper:
 <ul>
- 	<li><a href="https://www.dropbox.com/s/c0n3ce0828grlh7/FM2018.zip?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a> (<a href="https://www.dropbox.com/s/a7npuxpokeqm93c/fm18_demo.pdf?dl=1">demo</a>), Andrea Vandin, Maurice ter Beek, Axel Legay, Alberto Lluch Lafuente, 22nd International Symposium on Formal Methods (FM'18), Springer LNCS</li>
+ 	<li><a href="https://www.dropbox.com/s/c0n3ce0828grlh7/FM2018.zip?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a>, Andrea Vandin, Maurice ter Beek, Axel Legay, Alberto Lluch Lafuente, 22nd International Symposium on Formal Methods (FM'18), Springer LNCS</li>
+<li>And for its accompanying <a href="https://www.dropbox.com/s/a7npuxpokeqm93c/fm18_demo.pdf?dl=1">demo</a> </li>
 </ul>
-For reproducibility, we provide a <a href="https://www.dropbox.com/s/c0n3ce0828grlh7/FM2018.zip?dl=1">QFLAN project</a> containing all models and experiments described in the paper.
+For reproducibility, we provide a <a href="https://www.dropbox.com/s/c0n3ce0828grlh7/FM2018.zip?dl=1">QFLAN project</a> containing all models and experiments described in the paper and in the demo.
 
 To use it:
 <ol>
