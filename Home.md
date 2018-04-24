@@ -42,12 +42,9 @@ The tool is provided with a modern integrated development environment built usi
 </ul>
 
 <h1>Usage</h1>
-Currently, the tool has to be intended as accompanying material for the recently submitted draft: <a href="https://www.dropbox.com/s/tdclnizprfytpg0/fm18%2Btool.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems.</a>
-
-<p>
-</p>
-
-For reproducibility, we provide in the following page a <em>QFLAN</em> project containing all models and experiments described in the draft:
+Please see the pages 'Modles from ...' for:
 <ul>
- 	<li><a href="https://github.com/qflanTeam/QFLan/wiki/Sample-models">Sample models</a></li>
+ 	<li>Usage information</li>
+ 	<li>Reproducing experiments discussed in papers</li>
+ 	<li>Obtaining models described in papers</li>
 </ul>
