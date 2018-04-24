@@ -42,7 +42,7 @@ The tool is provided with a modern integrated development environment built usi
 </ul>
 
 <h1>Usage</h1>
-Please refer to the pages '**Modles from ...**' for:
+Please refer to the pages 'Modles from ...' for:
 <ul>
  	<li>Usage information</li>
  	<li>Reproducing experiments discussed in papers</li>
