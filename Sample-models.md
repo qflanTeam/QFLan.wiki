@@ -1,4 +1,4 @@
-This page provides additional material for the following draft:
+This page provides additional material for the following paper:
 <ul>
  	<li><a href="https://www.dropbox.com/s/c0n3ce0828grlh7/FM2018.zip?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a> (<a href="https://www.dropbox.com/s/a7npuxpokeqm93c/fm18_demo.pdf?dl=1">demo</a>)</li>
 </ul>
