@@ -1,6 +1,6 @@
 This page provides additional material for the following paper:
 <ul>
- 	<li><a href="https://www.dropbox.com/s/7788owu6x6xfjn1/tse.pdf?dl=1">A framework for quantitative modeling and analysis of highly (re)configurable systems</a></li>
+ 	<li><a href="https://www.dropbox.com/s/7788owu6x6xfjn1/tse.pdf?dl=1">A framework for quantitative modeling and analysis of highly (re)configurable systems</a>, Andrea Vandin, Maurice ter Beek, Axel Legay, Alberto Lluch Lafuente, IEEE Transactions on Software Engineering (TSE)</li>
 </ul>
 For reproducibility, we provide a <a href="https://www.dropbox.com/s/sz075k8p2d8dscu/TSE.zip?dl=1">QFLAN project</a> containing all models and experiments described in the draft.
 
