@@ -1,4 +1,4 @@
-The current version of the tool is presented in the following recently submitted drafts:
+The current version of the tool is presented in the following publications:
 <ul>
  	<li><a href="http://www.dropbox.com/s/7788owu6x6xfjn1/tse.pdf?dl=1">A framework for quantitative modeling and analysis of highly (re)configurable systems</a>, Andrea Vandin, Maurice ter Beek, Axel Legay, Alberto Lluch Lafuente, IEEE Transactions on Software Engineering (<a href="https://www.computer.org/web/tse">TSE</a>)</li>
  	<li><a href="https://www.dropbox.com/s/zu6o0sbu21m2ti5/fm18.pdf?dl=1">QFLan: A Tool for the Quantitative Analysis of Highly Reconfigurable Systems</a>, Andrea Vandin, Maurice ter Beek, Axel Legay, Alberto Lluch Lafuente, 22nd International Symposium on Formal Methods (FM'18), Springer LNCS</li>
