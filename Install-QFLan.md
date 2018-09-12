@@ -1,14 +1,14 @@
 QFLAN is a multi-platform application. It does not require any installation process, apart from a working installation of <strong>Java 8</strong>:
 <ul>
- 	<li>Install <strong>Java 8</strong> from <a href="https://java.com/en/download/">here</a>.</li>
+ 	<li>Install <strong>Java 8</strong> from <a href="https://java.com/en/download/"  target="_blank">here</a>.</li>
 </ul>
 Please, download and uncompress the correct version of QFLan:
 <ul>
- 	<li>QFLan for MAC OSX machines: <a href="https://www.dropbox.com/s/09w67itauu8lfl5/QFLan.dmg?dl=0">MAC</a>;</li>
- 	<li>QFLan for Windows machines running<strong> Java 32 </strong>bit: <a href="https://www.dropbox.com/s/go8nm1z1g63yipd/QFLan-win32.zip?dl=0">WINJava32</a>;</li>
- 	<li>QFLan for Windows machines running<strong> Java 64 </strong>bit: <a href="https://www.dropbox.com/s/rw2a74gafk6wzof/QFLan-win64.zip?dl=0">WINJava64</a>;</li>
- 	<li>QFLan for Ubuntu machines running <strong>Java 32 </strong>bit: <a href="https://www.dropbox.com/s/a2vyw1t6x9zggpx/QFLan-linux32.zip?dl=0">UbuntuJava32</a>;</li>
- 	<li>QFLan for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://www.dropbox.com/s/jewpaezi4nazyjs/QFLan-linux64.zip?dl=0">UbuntuJava64</a>.</li>
+ 	<li>QFLan for MAC OSX machines: <a href="https://www.dropbox.com/s/09w67itauu8lfl5/QFLan.dmg?dl=0" target="_blank">MAC</a>;</li>
+ 	<li>QFLan for Windows machines running<strong> Java 32 </strong>bit: <a href="https://www.dropbox.com/s/go8nm1z1g63yipd/QFLan-win32.zip?dl=0" target="_blank">WINJava32</a>;</li>
+ 	<li>QFLan for Windows machines running<strong> Java 64 </strong>bit: <a href="https://www.dropbox.com/s/rw2a74gafk6wzof/QFLan-win64.zip?dl=0" target="_blank">WINJava64</a>;</li>
+ 	<li>QFLan for Ubuntu machines running <strong>Java 32 </strong>bit: <a href="https://www.dropbox.com/s/a2vyw1t6x9zggpx/QFLan-linux32.zip?dl=0" target="_blank">UbuntuJava32</a>;</li>
+ 	<li>QFLan for Ubuntu machines running <strong>Java 64</strong> bit: <a href="https://www.dropbox.com/s/jewpaezi4nazyjs/QFLan-linux64.zip?dl=0" target="_blank">UbuntuJava64</a>.</li>
 </ul>
 <h1>First run</h1>
 <ol>
