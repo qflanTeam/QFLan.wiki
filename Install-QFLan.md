@@ -7,6 +7,9 @@ Please, download and uncompress the correct version of QFLan:
 - QFLan for Ubuntu machines: https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/ESYXZdoEgjNJisrDsBj8RO0Bu5QjA0DSHM6Bf8cog0nRnQ?e=vRgqOX
 
 <h1>First run</h1>
+
+> See further installation instructions and __troubleshooting__ in the page of the twin project RisQFLan https://github.com/RisQFLan/RisQFLan/wiki/Install-RisQFLan
+
 <ol>
  	<li><strong>Fully decompress</strong> the downloaded archive (e.g., Mac users should extract the QFLan app within the .dmg file in some appropriate folder)</li>
  	<li><strong>Run</strong> the executable contained in the extracted folder.</li>
@@ -19,6 +22,5 @@ Please, download and uncompress the correct version of QFLan:
 </li>
 </ol>
 
-> See further installation instructions and __troubleshooting__ in the page of the twin project RisQFLan https://github.com/RisQFLan/RisQFLan/wiki/Install-RisQFLan
 
 <img class="aligncenter" src="https://raw.githubusercontent.com/qflanTeam/QFLan/master/qflanLibrary.png" alt="QFLan library missing" />
