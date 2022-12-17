@@ -6,7 +6,7 @@ Please, download and uncompress the correct version of QFLan:
 - [QFLan for Windows machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/Ef_UNFVWnjZLkdqa4PKTxYQBNAMWlSWHS7UB5AtkTbGo0A?e=sUlfVx)
 - [QFLan for Ubuntu machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/ESYXZdoEgjNJisrDsBj8RO0Bu5QjA0DSHM6Bf8cog0nRnQ?e=vRgqOX)
 
-<h1>First run</h1>
+# First run
 
 > See further installation instructions and __troubleshooting__ in the page of the twin project RisQFLan https://github.com/RisQFLan/RisQFLan/wiki/Install-RisQFLan
 
@@ -21,3 +21,34 @@ Please, download and uncompress the correct version of QFLan:
 
 
 <img class="aligncenter" src="https://raw.githubusercontent.com/qflanTeam/QFLan/master/qflanLibrary.png" alt="QFLan library missing" />
+
+
+# Troubleshooting
+
+## In case of problems at startup due to missing/wrong JVM
+If you have multiple versions of Java installed in your machine, you might experience startup problems. In this case, you should tell QFLan  which version to use.
+These are two examples using Ubuntu or Mac OSx machines.
+- NOTE: These are example paths, you might have a slightly different path in your machine
+
+Open QFLan.ini and add:<br/>
+__if using Ubuntu__<br/>
+`  -vm`<br/>
+`  /usr/lib/jvm/java-11-openjdk-amd64/bin/java`<br/>
+
+__if using Mac OSx__<br/>
+`  -vm`<br/>
+`  /Library/Java/JavaVirtualMachines/jdk-11.0.14.jdk/Contents/Home/bin/java`<br/>
+
+__if using Windows__, identify and use the path to the java 11 installation
+
+1. This should be given in two lines, without preceding spaces. If you write '-vm path' in the same line, or if you have spaces before -vm, the option might be ignored
+2. The above path is given for a given ubuntu installation. Check if it is correct for your machine.
+
+## Mac OSX specific issues
+Upon downloading QFLan you might get error
+>__QFLan is damaged and can't be opened__
+
+This is an issue of Mac OS. You can easily solve it by executing the following in a terminal:
+`xattr -cr /Applications/QFLan.app`
+- You might have to replace QFLan's full path if different
+- This is explained in this [youtube video](https://www.youtube.com/watch?v=6fqzb4qpgcs).
