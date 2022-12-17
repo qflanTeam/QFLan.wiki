@@ -1,4 +1,4 @@
-# Installation and Download
+# Installation requirements
 
 QFLan does not require any installation process, apart for a working installation of **Java 11**, the latest LTS version, 
 - The tool supports both Oracle JDK and OpenJDK. It has been tested on
@@ -10,10 +10,7 @@ QFLan does not require any installation process, apart for a working installatio
     - The correct version of Java can be installed on ubuntu running in a terminal:
       - `sudo apt install openjdk-11-jre-headless`
 
-
-
-QFLAN is a multi-platform application. It does not require any installation process, apart from a working installation of <strong>Java 11</strong>:
-- Install <strong>Java 11</strong> from https://www.oracle.com/java/technologies/javase-jdk11-downloads.html
+# Download QFLan
 
 Please, download and uncompress the correct version of QFLan:
 - [QFLan for MAC OSX machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/Ea_udjRV9RpPjZBY6pTWxmwBRSZ6aFQ0Afs0SKPYV3bLBA?e=nFauFx)
