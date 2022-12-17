@@ -10,17 +10,14 @@ Please, download and uncompress the correct version of QFLan:
 
 > See further installation instructions and __troubleshooting__ in the page of the twin project RisQFLan https://github.com/RisQFLan/RisQFLan/wiki/Install-RisQFLan
 
-<ol>
- 	<li><strong>Fully decompress</strong> the downloaded archive (e.g., Mac users should extract the QFLan app within the .dmg file in some appropriate folder)</li>
- 	<li><strong>Run</strong> the executable contained in the extracted folder.</li>
- 	<li>QFLan will suggest a default workspace (i.e., a folder where all the created files will be stored). We suggest to do not use the default suggested folder, but rather to select one which does not require any privileges to be accessed.</li>
- 	<li>At first run users will be required to perform a simple extra installation step, as shown in the following screenshot:
-<ol>
- 	<li>Download the required jar file by clicking on "multivestaQFLan.jar"</li>
- 	<li>Tell QFLan where to find the downloaded jar file by locating it via the "Browse" button</li>
-</ol>
-</li>
-</ol>
+
+1. __Fully decompress__ the downloaded archive (e.g., Mac users should extract the QFLan app within the .dmg file in some appropriate folder)
+1. __Run__ the executable contained in the extracted folder.
+1. QFLan will suggest a default workspace (i.e., a folder where all the created files will be stored). We suggest to do not use the default suggested folder, but rather to select one which does not require any privileges to be accessed.
+
+1. At first run users will be required to perform a simple extra installation step, as shown in the following screenshot:
+ 	- Download the required jar file by clicking on multivestaQFLan.jar ([the file can be found here](https://github.com/qflanTeam/QFLan/blob/master/ws418/it.imt.qflan.core/distr/multivestaQFLan.jar))
+ 	- Tell QFLan where to find the downloaded jar file by locating it via the "Browse" button
 
 
 <img class="aligncenter" src="https://raw.githubusercontent.com/qflanTeam/QFLan/master/qflanLibrary.png" alt="QFLan library missing" />
