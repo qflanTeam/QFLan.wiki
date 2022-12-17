@@ -2,9 +2,9 @@ QFLAN is a multi-platform application. It does not require any installation p
 - Install <strong>Java 11</strong> from https://www.oracle.com/java/technologies/javase-jdk11-downloads.html
 
 Please, download and uncompress the correct version of QFLan:
-- QFLan for MAC OSX machines: https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/Ea_udjRV9RpPjZBY6pTWxmwBRSZ6aFQ0Afs0SKPYV3bLBA?e=nFauFx
-- QFLan for Windows machines: TODO
-- QFLan for Ubuntu machines: https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/ESYXZdoEgjNJisrDsBj8RO0Bu5QjA0DSHM6Bf8cog0nRnQ?e=vRgqOX
+- [QFLan for MAC OSX machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/Ea_udjRV9RpPjZBY6pTWxmwBRSZ6aFQ0Afs0SKPYV3bLBA?e=nFauFx)
+- [QFLan for Windows machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/Ef_UNFVWnjZLkdqa4PKTxYQBNAMWlSWHS7UB5AtkTbGo0A?e=sUlfVx)
+- [QFLan for Ubuntu machines](https://alumnisssup-my.sharepoint.com/:u:/g/personal/andrea_vandin_santannapisa_it/ESYXZdoEgjNJisrDsBj8RO0Bu5QjA0DSHM6Bf8cog0nRnQ?e=vRgqOX)
 
 <h1>First run</h1>
 
