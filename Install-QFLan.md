@@ -8,8 +8,6 @@ Please, download and uncompress the correct version of QFLan:
 
 # First run
 
-> See further installation instructions and __troubleshooting__ in the page of the twin project RisQFLan https://github.com/RisQFLan/RisQFLan/wiki/Install-RisQFLan
-
 
 1. __Fully decompress__ the downloaded archive (e.g., Mac users should extract the QFLan app within the .dmg file in some appropriate folder)
 1. __Run__ the executable contained in the extracted folder.
